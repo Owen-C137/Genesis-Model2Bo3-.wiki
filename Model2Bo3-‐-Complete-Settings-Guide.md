@@ -1,4 +1,3 @@
-# Model2Bo3 - Complete Settings Guide
 
 This guide provides detailed information about every setting in Model2Bo3, how they work, and when to use them.
 
